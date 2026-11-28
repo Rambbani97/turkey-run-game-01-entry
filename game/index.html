@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Turkey Run — A Thanksgiving Escape</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1a0f08; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas {
+    display: block;
+    width: min(100vw, 177.78vh);
+    height: min(100vh, 56.25vw);
+    image-rendering: auto;
+    background: #2a1a2e;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Turkey Run: a turkey escapes Thanksgiving dinner, chased by the farmer"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
